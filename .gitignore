@@ -19,6 +19,28 @@
 /storage/*.key
 /storage/pail
 /vendor
+
 Homestead.json
 Homestead.yaml
 Thumbs.db
+# Node modules
+/node_modules
+# Composer dependencies
+/vendor
+
+/storage/app/*
+!/storage/app/public
+/storage/framework/*
+/storage/logs/*
+
+# SQLite database (if used)
+database/*.sqlite
+
+# IDE/editor stuff
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
